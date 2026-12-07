@@ -1593,7 +1593,7 @@
     "id": 160,
     "section": "Safe Driving",
     "question": "If fog becomes so thick that you can barely see, you should:",
-    "correct": "Pull off the road, turn on your emergency flashers, and wait",
+    "correct": "Pull off the road, turn on your emergency flashers, and wait for conditions to improve",
     "incorrect": [
       "Turn on your high beams so you can see farther, and keep going",
       "Stop in your lane, turn off your lights, and wait"
@@ -1672,7 +1672,7 @@
   {
     "id": 168,
     "section": "Safe Driving",
-    "question": "Unless otherwise posted, the maximum speed on a two-lane undivided highway, or when towing a trailer, is:",
+    "question": "Unless otherwise posted, the maximum speed on a two-lane undivided highway and for vehicles towing trailers, is:",
     "correct": "55 mph",
     "incorrect": [
       "45 mph",
@@ -1692,7 +1692,7 @@
   {
     "id": 170,
     "section": "Safe Driving",
-    "question": "Drivers under 18 may use a cell phone while driving only:",
+    "question": "Drivers under 18 may use a cell phone while driving, except:",
     "correct": "To call for emergency help",
     "incorrect": [
       "If it is hands-free",

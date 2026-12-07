@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#14305a" />
+  <meta name="description" content="Free practice tests for the California DMV written driver's knowledge test." />
+  <title>CA DMV Practice Test</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="logo" aria-hidden="true">CA</span>
+      <span class="brand">DMV Practice Test</span>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+    <!-- Start screen -->
+    <section id="screen-start" class="screen" aria-labelledby="start-title">
+      <h1 id="start-title">Practice for your California written driving test</h1>
+      <p class="lead">
+        Questions are drawn at random from a bank of <strong><span id="bank-count">200</span></strong>
+        questions based on the California Driver's Handbook. There's no time limit.
+      </p>
+
+      <fieldset class="length-picker">
+        <legend>How many questions?</legend>
+        <div class="length-options">
+          <label class="length-option">
+            <input type="radio" name="length" value="20" checked />
+            <span class="length-card">
+              <span class="length-num">20</span>
+              <span class="length-sub">Quick practice</span>
+            </span>
+          </label>
+          <label class="length-option">
+            <input type="radio" name="length" value="45" />
+            <span class="length-card">
+              <span class="length-num">45</span>
+              <span class="length-sub">Full-length practice</span>
+            </span>
+          </label>
+        </div>
+      </fieldset>
+
+      <button id="btn-start" class="btn btn-primary btn-block" type="button" disabled>Loading questions…</button>
+      <p id="load-error" class="error" hidden>Sorry, the questions couldn't be loaded. Please refresh the page.</p>
+
+      <p class="fineprint">
+        This is an unofficial study aid. Always check the current
+        <a href="https://www.dmv.ca.gov/portal/file/california-driver-handbook-pdf" target="_blank" rel="noopener">California Driver's Handbook</a>
+        for the official rules.
+      </p>
+    </section>
+
+    <!-- Question screen -->
+    <section id="screen-quiz" class="screen" hidden aria-live="polite">
+      <div class="quiz-head">
+        <span id="progress-text" class="progress-text">Question 1 of 20</span>
+        <button id="btn-exit" class="link-btn" type="button">Exit test</button>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Test progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+
+      <div class="card">
+        <p id="q-section" class="q-section"></p>
+        <h2 id="q-text" class="q-text"></h2>
+        <div id="options" class="options" role="group" aria-labelledby="q-text"></div>
+        <div id="feedback" class="feedback" hidden role="status"></div>
+      </div>
+
+      <div class="quiz-actions">
+        <button id="btn-submit" class="btn btn-primary btn-block" type="button" disabled>Submit answer</button>
+        <button id="btn-next" class="btn btn-primary btn-block" type="button" hidden>Next question</button>
+      </div>
+      <p class="score-running">Correct so far: <strong id="running-score">0</strong></p>
+    </section>
+
+    <!-- Results screen -->
+    <section id="screen-results" class="screen" hidden aria-labelledby="results-title">
+      <div class="card results-card">
+        <h1 id="results-title">Your results</h1>
+        <div class="score-ring" id="score-ring">
+          <div class="score-inner">
+            <span id="score-fraction" class="score-fraction">0/20</span>
+            <span id="score-percent" class="score-percent">0%</span>
+          </div>
+        </div>
+        <p id="score-message" class="score-message"></p>
+      </div>
+
+      <div class="results-actions">
+        <button id="btn-again" class="btn btn-primary btn-block" type="button">Take another test</button>
+        <button id="btn-review" class="btn btn-secondary btn-block" type="button">Review missed questions</button>
+      </div>
+
+      <div id="review" class="review" hidden>
+        <h2>Questions you missed</h2>
+        <ol id="review-list" class="review-list"></ol>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

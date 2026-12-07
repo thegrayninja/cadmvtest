@@ -1,0 +1,2002 @@
+[
+  {
+    "id": 1,
+    "section": "An Introduction to Driving",
+    "question": "When using hand-to-hand steering, where should you place your hands on the steering wheel?",
+    "correct": "At 9 and 3 o'clock, or 8 and 4 o'clock",
+    "incorrect": [
+      "At 12 and 6 o'clock",
+      "Both hands together at 12 o'clock"
+    ]
+  },
+  {
+    "id": 2,
+    "section": "An Introduction to Driving",
+    "question": "Hand-over-hand steering is best used for:",
+    "correct": "Low-speed turns, parking, and recovering from a skid",
+    "incorrect": [
+      "Changing lanes at high speeds on the freeway",
+      "Driving straight on the highway at a steady speed"
+    ]
+  },
+  {
+    "id": 3,
+    "section": "An Introduction to Driving",
+    "question": "How far before a turn should you start signaling?",
+    "correct": "At least 100 feet",
+    "incorrect": [
+      "At least 25 feet",
+      "At least 500 feet"
+    ]
+  },
+  {
+    "id": 4,
+    "section": "An Introduction to Driving",
+    "question": "On a freeway, how long should you signal before changing lanes?",
+    "correct": "At least 5 seconds",
+    "incorrect": [
+      "At least 1 second",
+      "At least 2 seconds"
+    ]
+  },
+  {
+    "id": 5,
+    "section": "An Introduction to Driving",
+    "question": "When should you use hand signals?",
+    "correct": "When your signal lights are broken or hard to see in bright sun",
+    "incorrect": [
+      "Only when driving in a school zone or near a playground",
+      "Only when making a U-turn at an intersection"
+    ]
+  },
+  {
+    "id": 6,
+    "section": "An Introduction to Driving",
+    "question": "You must dim your high beams to low beams within how many feet of an oncoming vehicle?",
+    "correct": "500 feet",
+    "incorrect": [
+      "200 feet",
+      "1,000 feet"
+    ]
+  },
+  {
+    "id": 7,
+    "section": "An Introduction to Driving",
+    "question": "You must dim your high beams when you are within how many feet of a vehicle you are following?",
+    "correct": "300 feet",
+    "incorrect": [
+      "100 feet",
+      "700 feet"
+    ]
+  },
+  {
+    "id": 8,
+    "section": "An Introduction to Driving",
+    "question": "Driving with only your parking lights on is:",
+    "correct": "Illegal",
+    "incorrect": [
+      "Legal at dusk",
+      "Legal in light fog"
+    ]
+  },
+  {
+    "id": 9,
+    "section": "An Introduction to Driving",
+    "question": "You must use your headlights when it is too dark to see a person or vehicle how far away?",
+    "correct": "1,000 feet",
+    "incorrect": [
+      "300 feet",
+      "2,500 feet"
+    ]
+  },
+  {
+    "id": 10,
+    "section": "An Introduction to Driving",
+    "question": "Headlights must be turned on starting how long after sunset?",
+    "correct": "30 minutes",
+    "incorrect": [
+      "10 minutes",
+      "1 hour"
+    ]
+  },
+  {
+    "id": 11,
+    "section": "An Introduction to Driving",
+    "question": "If you are using your windshield wipers because of fog, rain, or snow, you must also:",
+    "correct": "Turn on your low-beam headlights",
+    "incorrect": [
+      "Turn on your high-beam headlights",
+      "Turn on your emergency flashers"
+    ]
+  },
+  {
+    "id": 12,
+    "section": "An Introduction to Driving",
+    "question": "Which is a way to warn drivers behind you of a hazard ahead?",
+    "correct": "Turn on your flashers or tap your brake pedal 3 or 4 times",
+    "incorrect": [
+      "Flash your high beams at them several times",
+      "Sound your horn repeatedly until they slow down"
+    ]
+  },
+  {
+    "id": 13,
+    "section": "An Introduction to Driving",
+    "question": "If your vehicle has trouble and you cannot get completely off the road, where should you avoid stopping?",
+    "correct": "Just over a hill or just around a curve",
+    "incorrect": [
+      "On a straight section of road where others can see you",
+      "As far to the right as possible"
+    ]
+  },
+  {
+    "id": 14,
+    "section": "An Introduction to Driving",
+    "question": "Wearing a headset or earplugs in both ears while driving is:",
+    "correct": "Illegal",
+    "incorrect": [
+      "Legal if the volume is low",
+      "Legal only on freeways"
+    ]
+  },
+  {
+    "id": 15,
+    "section": "Navigating the Roads",
+    "question": "A single solid yellow line marks:",
+    "correct": "The center of a two-way road",
+    "incorrect": [
+      "The right edge of a freeway",
+      "The edge of a bicycle lane"
+    ]
+  },
+  {
+    "id": 16,
+    "section": "Navigating the Roads",
+    "question": "What do double solid yellow lines mean?",
+    "correct": "Do not cross them to pass",
+    "incorrect": [
+      "Passing is allowed in both directions",
+      "The lane ends ahead"
+    ]
+  },
+  {
+    "id": 17,
+    "section": "Navigating the Roads",
+    "question": "You may cross a single set of double solid yellow lines to:",
+    "correct": "Turn left into a driveway or private road, or to make a U-turn",
+    "incorrect": [
+      "Pass a slow-moving vehicle when the road ahead is clear",
+      "Pass a vehicle that is stopped to make a right turn"
+    ]
+  },
+  {
+    "id": 18,
+    "section": "Navigating the Roads",
+    "question": "Two sets of double solid yellow lines spaced 2 or more feet apart should be treated as:",
+    "correct": "A barrier that you may cross only at designated openings",
+    "incorrect": [
+      "A center left turn lane for vehicles going either way",
+      "A passing zone when no traffic is coming"
+    ]
+  },
+  {
+    "id": 19,
+    "section": "Navigating the Roads",
+    "question": "A broken yellow line on your side of the road means:",
+    "correct": "You may pass when it is safe",
+    "incorrect": [
+      "Passing is never allowed",
+      "Your lane is about to end"
+    ]
+  },
+  {
+    "id": 20,
+    "section": "Navigating the Roads",
+    "question": "Double solid white lines separate:",
+    "correct": "Regular traffic lanes from preferential lanes, such as HOV lanes",
+    "incorrect": [
+      "Traffic moving in opposite directions on a two-way road",
+      "A parking lane from a bicycle lane on city streets"
+    ]
+  },
+  {
+    "id": 21,
+    "section": "Navigating the Roads",
+    "question": "When may you change lanes across double solid white lines?",
+    "correct": "Never",
+    "incorrect": [
+      "When traffic is light",
+      "When you need to exit the freeway"
+    ]
+  },
+  {
+    "id": 22,
+    "section": "Navigating the Roads",
+    "question": "On a road with several lanes in your direction, the Number 1 lane is:",
+    "correct": "The far-left (fast) lane",
+    "incorrect": [
+      "The far-right lane",
+      "The center lane"
+    ]
+  },
+  {
+    "id": 23,
+    "section": "Navigating the Roads",
+    "question": "Which lane should you use to enter or exit traffic?",
+    "correct": "The right lane",
+    "incorrect": [
+      "The left lane",
+      "The center lane"
+    ]
+  },
+  {
+    "id": 24,
+    "section": "Navigating the Roads",
+    "question": "Before changing lanes, you should:",
+    "correct": "Signal, check your mirrors, and look over your shoulder to check blind spots",
+    "incorrect": [
+      "Slow down by at least 10 mph before moving over",
+      "Sound your horn to warn other drivers you are moving over"
+    ]
+  },
+  {
+    "id": 25,
+    "section": "Navigating the Roads",
+    "question": "Once you have started a turn at an intersection, you should:",
+    "correct": "Complete the turn",
+    "incorrect": [
+      "Back up if you change your mind",
+      "Stop in the intersection until the road is clear"
+    ]
+  },
+  {
+    "id": 26,
+    "section": "Navigating the Roads",
+    "question": "HOV (carpool) lanes are marked with:",
+    "correct": "A diamond symbol and the words \"Carpool Lane\"",
+    "incorrect": [
+      "A green bicycle symbol and the words \"Bike Route\"",
+      "A red triangle and the words \"Express Lane\""
+    ]
+  },
+  {
+    "id": 27,
+    "section": "Navigating the Roads",
+    "question": "What is the maximum distance you may drive in a center left turn lane?",
+    "correct": "200 feet",
+    "incorrect": [
+      "50 feet",
+      "500 feet"
+    ]
+  },
+  {
+    "id": 28,
+    "section": "Navigating the Roads",
+    "question": "May you use a center left turn lane to pass another vehicle?",
+    "correct": "No, it is not a passing lane",
+    "incorrect": [
+      "Yes, if there is no oncoming traffic",
+      "Yes, but only on two-lane roads"
+    ]
+  },
+  {
+    "id": 29,
+    "section": "Navigating the Roads",
+    "question": "If you are driving slowly on a two-lane road where passing is unsafe, you must use a turnout when how many vehicles are behind you?",
+    "correct": "5 or more",
+    "incorrect": [
+      "2 or more",
+      "10 or more"
+    ]
+  },
+  {
+    "id": 30,
+    "section": "Navigating the Roads",
+    "question": "You may drive in a bicycle lane when you are turning within how many feet of an intersection?",
+    "correct": "200 feet",
+    "incorrect": [
+      "50 feet",
+      "500 feet"
+    ]
+  },
+  {
+    "id": 31,
+    "section": "Navigating the Roads",
+    "question": "Before turning right at an intersection, in what order should you look?",
+    "correct": "Left, right, then left again",
+    "incorrect": [
+      "Right, left, then right again",
+      "Straight ahead only"
+    ]
+  },
+  {
+    "id": 32,
+    "section": "Navigating the Roads",
+    "question": "Unless a sign prohibits it, you may turn right at a solid red light:",
+    "correct": "After coming to a complete stop and yielding",
+    "incorrect": [
+      "Without stopping if no one is coming",
+      "Never"
+    ]
+  },
+  {
+    "id": 33,
+    "section": "Navigating the Roads",
+    "question": "May you turn right against a red arrow?",
+    "correct": "No",
+    "incorrect": [
+      "Yes, after a complete stop",
+      "Yes, if there are no pedestrians"
+    ]
+  },
+  {
+    "id": 34,
+    "section": "Navigating the Roads",
+    "question": "When using a dedicated right turn lane, you must always:",
+    "correct": "Yield to pedestrians in the crosswalk",
+    "incorrect": [
+      "Come to a complete stop even when the light is green",
+      "Turn into the far-left lane"
+    ]
+  },
+  {
+    "id": 35,
+    "section": "Navigating the Roads",
+    "question": "While waiting to make a left turn, you should keep your wheels:",
+    "correct": "Pointed straight ahead until it is safe to turn",
+    "incorrect": [
+      "Turned to the left so you are ready to go",
+      "Turned to the right, away from oncoming traffic"
+    ]
+  },
+  {
+    "id": 36,
+    "section": "Navigating the Roads",
+    "question": "A left turn on a red light is allowed only when:",
+    "correct": "From a one-way street onto a one-way street, after stopping",
+    "incorrect": [
+      "From a two-way street onto a one-way street, after stopping",
+      "From any street, whenever no oncoming traffic is visible"
+    ]
+  },
+  {
+    "id": 37,
+    "section": "Navigating the Roads",
+    "question": "In a residential district, you may make a U-turn if no vehicles are approaching within:",
+    "correct": "200 feet",
+    "incorrect": [
+      "50 feet",
+      "1,000 feet"
+    ]
+  },
+  {
+    "id": 38,
+    "section": "Navigating the Roads",
+    "question": "Where is a U-turn never allowed?",
+    "correct": "On a one-way street",
+    "incorrect": [
+      "At an intersection on a green light with no sign prohibiting it",
+      "Across a double yellow line"
+    ]
+  },
+  {
+    "id": 39,
+    "section": "Navigating the Roads",
+    "question": "May you make a U-turn in front of a fire station?",
+    "correct": "No, never",
+    "incorrect": [
+      "Yes, if no fire engines are present",
+      "Yes, at night only"
+    ]
+  },
+  {
+    "id": 40,
+    "section": "Navigating the Roads",
+    "question": "In a business district, U-turns are allowed:",
+    "correct": "Only at an intersection or at an opening in a divided highway",
+    "incorrect": [
+      "Anywhere in the block, as long as the road is clear",
+      "In the middle of any block with no oncoming traffic"
+    ]
+  },
+  {
+    "id": 41,
+    "section": "Navigating the Roads",
+    "question": "When merging onto a highway, keep at least how much space between you and the vehicle ahead?",
+    "correct": "3 seconds",
+    "incorrect": [
+      "1 second",
+      "10 seconds"
+    ]
+  },
+  {
+    "id": 42,
+    "section": "Navigating the Roads",
+    "question": "Before exiting a highway, you should signal for about:",
+    "correct": "5 seconds (about 400 feet)",
+    "incorrect": [
+      "1 second (about 50 feet)",
+      "30 seconds (about half a mile)"
+    ]
+  },
+  {
+    "id": 43,
+    "section": "Navigating the Roads",
+    "question": "When entering or merging onto a highway, you need a gap of about:",
+    "correct": "300 feet (a full block)",
+    "incorrect": [
+      "100 feet",
+      "1 mile"
+    ]
+  },
+  {
+    "id": 44,
+    "section": "Navigating the Roads",
+    "question": "You want to turn left and an oncoming vehicle has its right turn signal on. You should:",
+    "correct": "Wait until it actually begins its turn before you turn",
+    "incorrect": [
+      "Turn immediately, since the other driver is signaling",
+      "Sound your horn and then make your turn"
+    ]
+  },
+  {
+    "id": 45,
+    "section": "Navigating the Roads",
+    "question": "To pass safely on a two-lane road, a hill or curve ahead should be at least how far away?",
+    "correct": "One-third of a mile",
+    "incorrect": [
+      "100 feet",
+      "One-tenth of a mile"
+    ]
+  },
+  {
+    "id": 46,
+    "section": "Navigating the Roads",
+    "question": "You should not pass within how many feet of an intersection, bridge, tunnel, or railroad crossing?",
+    "correct": "100 feet",
+    "incorrect": [
+      "25 feet",
+      "500 feet"
+    ]
+  },
+  {
+    "id": 47,
+    "section": "Navigating the Roads",
+    "question": "When may you pass another vehicle on the right?",
+    "correct": "When the driver ahead is turning left and there is room to pass",
+    "incorrect": [
+      "Whenever there is a paved shoulder wide enough for your vehicle",
+      "When the vehicle ahead is going under the speed limit on a two-lane road"
+    ]
+  },
+  {
+    "id": 48,
+    "section": "Navigating the Roads",
+    "question": "When another vehicle is passing you, you should:",
+    "correct": "Maintain your lane position and speed",
+    "incorrect": [
+      "Speed up so they cannot get ahead of you",
+      "Move onto the shoulder and slow down sharply"
+    ]
+  },
+  {
+    "id": 49,
+    "section": "Navigating the Roads",
+    "question": "In which direction does traffic travel in a roundabout?",
+    "correct": "Counterclockwise",
+    "incorrect": [
+      "Clockwise",
+      "Either direction"
+    ]
+  },
+  {
+    "id": 50,
+    "section": "Navigating the Roads",
+    "question": "When entering a roundabout, you must yield to:",
+    "correct": "Traffic already in the roundabout",
+    "incorrect": [
+      "Traffic waiting to enter",
+      "Large trucks only"
+    ]
+  },
+  {
+    "id": 51,
+    "section": "Navigating the Roads",
+    "question": "If you miss your exit in a roundabout, you should:",
+    "correct": "Continue around until you reach it again",
+    "incorrect": [
+      "Back up to the exit",
+      "Stop and wait for traffic to clear"
+    ]
+  },
+  {
+    "id": 52,
+    "section": "Navigating the Roads",
+    "question": "After parallel parking, your vehicle should be within how far of the curb?",
+    "correct": "18 inches",
+    "incorrect": [
+      "6 inches",
+      "30 inches"
+    ]
+  },
+  {
+    "id": 53,
+    "section": "Navigating the Roads",
+    "question": "When parking downhill next to a curb, turn your front wheels:",
+    "correct": "Toward the curb",
+    "incorrect": [
+      "Away from the curb",
+      "Straight ahead"
+    ]
+  },
+  {
+    "id": 54,
+    "section": "Navigating the Roads",
+    "question": "When parking uphill next to a curb, turn your front wheels:",
+    "correct": "Away from the curb, and let the vehicle roll back until the wheel touches the curb",
+    "incorrect": [
+      "Toward the curb, so the vehicle rolls into it if the brakes fail",
+      "Straight ahead, with the parking brake set"
+    ]
+  },
+  {
+    "id": 55,
+    "section": "Navigating the Roads",
+    "question": "When parking on a hill with no curb, turn your wheels:",
+    "correct": "Toward the shoulder of the road",
+    "incorrect": [
+      "Toward the center of the road",
+      "Straight ahead"
+    ]
+  },
+  {
+    "id": 56,
+    "section": "Navigating the Roads",
+    "question": "A white painted curb means:",
+    "correct": "Stop only long enough to pick up or drop off passengers",
+    "incorrect": [
+      "Stop only long enough to load or unload freight",
+      "Parking reserved for disabled persons only"
+    ]
+  },
+  {
+    "id": 57,
+    "section": "Navigating the Roads",
+    "question": "A green painted curb means:",
+    "correct": "Park for a limited time",
+    "incorrect": [
+      "No stopping or parking",
+      "Parking for disabled persons only"
+    ]
+  },
+  {
+    "id": 58,
+    "section": "Navigating the Roads",
+    "question": "A yellow painted curb means:",
+    "correct": "Stop to load or unload passengers or freight",
+    "incorrect": [
+      "Park for a limited time",
+      "Parking for disabled persons only"
+    ]
+  },
+  {
+    "id": 59,
+    "section": "Navigating the Roads",
+    "question": "A red painted curb means:",
+    "correct": "No stopping, standing, or parking",
+    "incorrect": [
+      "Load and unload passengers only",
+      "Park for up to 15 minutes"
+    ]
+  },
+  {
+    "id": 60,
+    "section": "Navigating the Roads",
+    "question": "A blue painted curb means:",
+    "correct": "Parking for disabled persons with a placard or special plate",
+    "incorrect": [
+      "Parking reserved for police and emergency vehicles only",
+      "Parking for a limited time, as posted on a nearby sign"
+    ]
+  },
+  {
+    "id": 61,
+    "section": "Navigating the Roads",
+    "question": "You may not park within how many feet of a fire hydrant?",
+    "correct": "15 feet",
+    "incorrect": [
+      "5 feet",
+      "50 feet"
+    ]
+  },
+  {
+    "id": 62,
+    "section": "Navigating the Roads",
+    "question": "You may not park within how many feet of a sidewalk ramp for disabled persons?",
+    "correct": "3 feet",
+    "incorrect": [
+      "1 foot",
+      "15 feet"
+    ]
+  },
+  {
+    "id": 63,
+    "section": "Navigating the Roads",
+    "question": "Without a curb extension, you may not park within how many feet of a crosswalk?",
+    "correct": "20 feet",
+    "incorrect": [
+      "5 feet",
+      "50 feet"
+    ]
+  },
+  {
+    "id": 64,
+    "section": "Navigating the Roads",
+    "question": "May you park in the crosshatched (striped) area next to a disabled parking space?",
+    "correct": "No, never",
+    "incorrect": [
+      "Yes, for up to 15 minutes",
+      "Yes, if you have a disabled placard"
+    ]
+  },
+  {
+    "id": 65,
+    "section": "Navigating the Roads",
+    "question": "When a law enforcement officer signals you to pull over, you should:",
+    "correct": "Signal right and move onto the right shoulder",
+    "incorrect": [
+      "Stop immediately in your lane and turn on your flashers",
+      "Speed up and pull over at the next exit"
+    ]
+  },
+  {
+    "id": 66,
+    "section": "Laws and Rules of the Road",
+    "question": "A flashing red traffic light means:",
+    "correct": "Stop, then go when it is safe",
+    "incorrect": [
+      "Slow down but you do not need to stop",
+      "The signal is broken, so proceed at normal speed"
+    ]
+  },
+  {
+    "id": 67,
+    "section": "Laws and Rules of the Road",
+    "question": "A red arrow means:",
+    "correct": "Stop and do not turn until a green light or green arrow appears",
+    "incorrect": [
+      "You may turn after coming to a full stop if the way is clear",
+      "Yield to oncoming traffic, then turn when clear"
+    ]
+  },
+  {
+    "id": 68,
+    "section": "Laws and Rules of the Road",
+    "question": "A solid yellow traffic light means:",
+    "correct": "The light is about to turn red; stop if you can do so safely",
+    "incorrect": [
+      "Speed up to get through the intersection",
+      "Proceed with caution; you never need to stop"
+    ]
+  },
+  {
+    "id": 69,
+    "section": "Laws and Rules of the Road",
+    "question": "A flashing yellow traffic light means:",
+    "correct": "Proceed with caution; you do not need to stop",
+    "incorrect": [
+      "Stop completely, then proceed when it is safe",
+      "The light is about to turn from red to green"
+    ]
+  },
+  {
+    "id": 70,
+    "section": "Laws and Rules of the Road",
+    "question": "A flashing yellow arrow means:",
+    "correct": "You may turn left after yielding to oncoming traffic; the turn is not protected",
+    "incorrect": [
+      "Oncoming traffic is stopped, so your left turn is protected",
+      "Left turns are not allowed until the arrow turns green"
+    ]
+  },
+  {
+    "id": 71,
+    "section": "Laws and Rules of the Road",
+    "question": "A solid yellow arrow means:",
+    "correct": "The protected turn is ending",
+    "incorrect": [
+      "A protected turn is about to begin",
+      "You must stop and then turn"
+    ]
+  },
+  {
+    "id": 72,
+    "section": "Laws and Rules of the Road",
+    "question": "A green arrow means:",
+    "correct": "You may make a protected turn; oncoming traffic is stopped by a red light",
+    "incorrect": [
+      "You may turn, but you must yield to oncoming traffic first",
+      "You must come to a full stop before you turn"
+    ]
+  },
+  {
+    "id": 73,
+    "section": "Laws and Rules of the Road",
+    "question": "When the light is solid green, you should:",
+    "correct": "Go, but yield to anyone still in the intersection",
+    "incorrect": [
+      "Go without checking, since you have the right-of-way",
+      "Come to a full stop first, then proceed through"
+    ]
+  },
+  {
+    "id": 74,
+    "section": "Laws and Rules of the Road",
+    "question": "If a traffic signal is not working, you should:",
+    "correct": "Stop as if there were stop signs in all directions, then proceed when safe",
+    "incorrect": [
+      "Proceed through the intersection at normal speed",
+      "Treat it as a yield sign and slow down only if needed"
+    ]
+  },
+  {
+    "id": 75,
+    "section": "Laws and Rules of the Road",
+    "question": "You should not enter an intersection on a green light unless:",
+    "correct": "You can get completely across before the light turns red",
+    "incorrect": [
+      "You have waited at least 5 seconds after it turned green",
+      "You flash your headlights to warn other drivers first"
+    ]
+  },
+  {
+    "id": 76,
+    "section": "Laws and Rules of the Road",
+    "question": "A pedestrian is still crossing when the signal begins to show a flashing DON'T WALK. You must:",
+    "correct": "Yield to the pedestrian",
+    "incorrect": [
+      "Sound your horn so they hurry",
+      "Proceed, since they should not be crossing"
+    ]
+  },
+  {
+    "id": 77,
+    "section": "Laws and Rules of the Road",
+    "question": "At a STOP sign, you must make a full stop:",
+    "correct": "Before the limit line, crosswalk, or intersection",
+    "incorrect": [
+      "After the crosswalk, at the edge of the intersection",
+      "Only if other vehicles or pedestrians are present"
+    ]
+  },
+  {
+    "id": 78,
+    "section": "Laws and Rules of the Road",
+    "question": "A YIELD sign means:",
+    "correct": "Slow down and be ready to stop for vehicles, bicyclists, and pedestrians",
+    "incorrect": [
+      "Always come to a complete stop, even if no one is coming",
+      "Speed up to merge in front of other traffic"
+    ]
+  },
+  {
+    "id": 79,
+    "section": "Laws and Rules of the Road",
+    "question": "A sign with a red circle and a red line through it means:",
+    "correct": "The action shown inside the circle is not allowed",
+    "incorrect": [
+      "The action shown inside the circle is required",
+      "The action shown is recommended but optional"
+    ]
+  },
+  {
+    "id": 80,
+    "section": "Laws and Rules of the Road",
+    "question": "At night, if red road reflectors shine back at you in your headlights, it means:",
+    "correct": "You are driving the wrong way",
+    "incorrect": [
+      "You are in the correct lane",
+      "There is road construction ahead"
+    ]
+  },
+  {
+    "id": 81,
+    "section": "Laws and Rules of the Road",
+    "question": "A round yellow-and-black sign or an X-shaped sign means:",
+    "correct": "Railroad crossing ahead",
+    "incorrect": [
+      "School zone ahead",
+      "Hospital ahead"
+    ]
+  },
+  {
+    "id": 82,
+    "section": "Laws and Rules of the Road",
+    "question": "A five-sided (pentagon-shaped) sign means:",
+    "correct": "School ahead",
+    "incorrect": [
+      "Railroad crossing ahead",
+      "Yield ahead"
+    ]
+  },
+  {
+    "id": 83,
+    "section": "Laws and Rules of the Road",
+    "question": "Diamond-shaped signs:",
+    "correct": "Warn of road conditions and dangers ahead",
+    "incorrect": [
+      "Show rules you must obey",
+      "Show the location of gas and food services"
+    ]
+  },
+  {
+    "id": 84,
+    "section": "Laws and Rules of the Road",
+    "question": "White rectangular signs:",
+    "correct": "Communicate rules you must obey",
+    "incorrect": [
+      "Warn of hazards or road conditions ahead",
+      "Mark school zones and school crossings"
+    ]
+  },
+  {
+    "id": 85,
+    "section": "Laws and Rules of the Road",
+    "question": "If you pass a DO NOT ENTER or WRONG WAY sign and find yourself going against traffic, you should:",
+    "correct": "Back out or turn around when it is safe",
+    "incorrect": [
+      "Continue to the next exit",
+      "Stop and wait for traffic to clear"
+    ]
+  },
+  {
+    "id": 86,
+    "section": "Laws and Rules of the Road",
+    "question": "At an intersection without signs or signals, who has the right-of-way?",
+    "correct": "The vehicle that arrives first",
+    "incorrect": [
+      "The largest vehicle",
+      "The vehicle on the left"
+    ]
+  },
+  {
+    "id": 87,
+    "section": "Laws and Rules of the Road",
+    "question": "If you and another vehicle arrive at an intersection at the same time, you should yield to:",
+    "correct": "The vehicle, pedestrian, or bicyclist on your right",
+    "incorrect": [
+      "The vehicle on your left",
+      "The vehicle going straight, regardless of side"
+    ]
+  },
+  {
+    "id": 88,
+    "section": "Laws and Rules of the Road",
+    "question": "At a T intersection without stop signs or signals, who has the right-of-way?",
+    "correct": "Traffic on the through road",
+    "incorrect": [
+      "Traffic on the road that ends",
+      "Whoever is going faster"
+    ]
+  },
+  {
+    "id": 89,
+    "section": "Laws and Rules of the Road",
+    "question": "When turning left at an intersection, you must yield to:",
+    "correct": "Pedestrians and approaching vehicles close enough to be dangerous",
+    "incorrect": [
+      "No one, since oncoming traffic must yield to you",
+      "Only pedestrians in marked crosswalks"
+    ]
+  },
+  {
+    "id": 90,
+    "section": "Laws and Rules of the Road",
+    "question": "Entering an intersection when you do not have room to get completely across before the light turns red is:",
+    "correct": "Against the law",
+    "incorrect": [
+      "Legal if the light is green",
+      "Legal at night"
+    ]
+  },
+  {
+    "id": 91,
+    "section": "Laws and Rules of the Road",
+    "question": "Under California law, which of these people is considered a pedestrian?",
+    "correct": "A person on a skateboard or using a wheelchair",
+    "incorrect": [
+      "A person riding a motorcycle on the street",
+      "A person driving a golf cart on the road"
+    ]
+  },
+  {
+    "id": 92,
+    "section": "Laws and Rules of the Road",
+    "question": "A vehicle ahead of you in the next lane is stopped at a crosswalk. You should:",
+    "correct": "Not pass it; stop and check for pedestrians",
+    "incorrect": [
+      "Pass it carefully on the left side",
+      "Sound your horn, then pass it"
+    ]
+  },
+  {
+    "id": 93,
+    "section": "Laws and Rules of the Road",
+    "question": "If a pedestrian at a crosswalk makes eye contact with you, it usually means:",
+    "correct": "They are ready to cross, so you should yield",
+    "incorrect": [
+      "They want you to go first before they cross",
+      "They need you to pull over and help them"
+    ]
+  },
+  {
+    "id": 94,
+    "section": "Laws and Rules of the Road",
+    "question": "Do pedestrians have the right-of-way in unmarked crosswalks?",
+    "correct": "Yes, in both marked and unmarked crosswalks",
+    "incorrect": [
+      "No, only in marked crosswalks",
+      "Only when a WALK signal is showing"
+    ]
+  },
+  {
+    "id": 95,
+    "section": "Laws and Rules of the Road",
+    "question": "A pedestrian using a guide dog or a white cane:",
+    "correct": "Has the right-of-way at all times",
+    "incorrect": [
+      "Has the right-of-way only in marked crosswalks",
+      "Has the right-of-way only at traffic signals"
+    ]
+  },
+  {
+    "id": 96,
+    "section": "Laws and Rules of the Road",
+    "question": "Which should you NOT do near a blind pedestrian?",
+    "correct": "Honk your horn at them",
+    "incorrect": [
+      "Stop at the limit line",
+      "Wait patiently for them to finish crossing"
+    ]
+  },
+  {
+    "id": 97,
+    "section": "Laws and Rules of the Road",
+    "question": "On a steep, narrow mountain road where two vehicles cannot pass, who has the right-of-way?",
+    "correct": "The vehicle facing uphill",
+    "incorrect": [
+      "The vehicle facing downhill",
+      "The larger vehicle"
+    ]
+  },
+  {
+    "id": 98,
+    "section": "Laws and Rules of the Road",
+    "question": "At 55 mph, a passenger vehicle can stop within about 300 feet. A large truck at the same speed can take up to:",
+    "correct": "400 feet",
+    "incorrect": [
+      "150 feet",
+      "250 feet"
+    ]
+  },
+  {
+    "id": 99,
+    "section": "Laws and Rules of the Road",
+    "question": "The blind spots around large trucks and buses are called:",
+    "correct": "No Zones",
+    "incorrect": [
+      "Safety Zones",
+      "Dead Lanes"
+    ]
+  },
+  {
+    "id": 100,
+    "section": "Laws and Rules of the Road",
+    "question": "When passing a large truck, you should pass:",
+    "correct": "On its left side, then move ahead of it",
+    "incorrect": [
+      "On its right side, then move ahead of it",
+      "On the shoulder, then merge in ahead of it"
+    ]
+  },
+  {
+    "id": 101,
+    "section": "Laws and Rules of the Road",
+    "question": "On a divided highway with four or more lanes in one direction, large trucks may use:",
+    "correct": "The two right lanes",
+    "incorrect": [
+      "Only the far-left lane",
+      "Any lane"
+    ]
+  },
+  {
+    "id": 102,
+    "section": "Laws and Rules of the Road",
+    "question": "When passing a bus, streetcar, or trolley that is stopped to load passengers, do not go faster than:",
+    "correct": "10 mph",
+    "incorrect": [
+      "25 mph",
+      "35 mph"
+    ]
+  },
+  {
+    "id": 103,
+    "section": "Laws and Rules of the Road",
+    "question": "What following distance should you allow behind a motorcycle?",
+    "correct": "3 seconds",
+    "incorrect": [
+      "1 second",
+      "Half a second"
+    ]
+  },
+  {
+    "id": 104,
+    "section": "Laws and Rules of the Road",
+    "question": "In California, motorcycle lane splitting is:",
+    "correct": "Legal",
+    "incorrect": [
+      "Illegal",
+      "Legal only on city streets"
+    ]
+  },
+  {
+    "id": 105,
+    "section": "Laws and Rules of the Road",
+    "question": "May you pass a motorcycle in the same lane?",
+    "correct": "No, never",
+    "incorrect": [
+      "Yes, if the motorcycle is moving slowly",
+      "Yes, on the freeway"
+    ]
+  },
+  {
+    "id": 106,
+    "section": "Laws and Rules of the Road",
+    "question": "When an emergency vehicle approaches with a siren and red lights, you should:",
+    "correct": "Drive to the right edge of the road and stop until it passes",
+    "incorrect": [
+      "Speed up so you stay ahead of the emergency vehicle",
+      "Stop immediately in your lane until it passes"
+    ]
+  },
+  {
+    "id": 107,
+    "section": "Laws and Rules of the Road",
+    "question": "If you are already in an intersection when an emergency vehicle approaches, you should:",
+    "correct": "Continue through the intersection, then drive to the right and stop",
+    "incorrect": [
+      "Stop in the middle of the intersection until it passes",
+      "Back up out of the intersection to make room"
+    ]
+  },
+  {
+    "id": 108,
+    "section": "Laws and Rules of the Road",
+    "question": "It is illegal to follow within how many feet of a fire engine, police vehicle, or ambulance using its siren or lights?",
+    "correct": "300 feet",
+    "incorrect": [
+      "50 feet",
+      "1,000 feet"
+    ]
+  },
+  {
+    "id": 109,
+    "section": "Laws and Rules of the Road",
+    "question": "If a law enforcement officer's directions conflict with a traffic signal, you should:",
+    "correct": "Follow the officer's directions",
+    "incorrect": [
+      "Follow the traffic signal",
+      "Do whichever seems faster"
+    ]
+  },
+  {
+    "id": 110,
+    "section": "Laws and Rules of the Road",
+    "question": "An orange-and-red triangle on the back of a vehicle means:",
+    "correct": "It is a slow-moving vehicle",
+    "incorrect": [
+      "It is carrying hazardous materials",
+      "It is an emergency vehicle"
+    ]
+  },
+  {
+    "id": 111,
+    "section": "Laws and Rules of the Road",
+    "question": "Bicyclists under what age must wear a helmet?",
+    "correct": "18",
+    "incorrect": [
+      "12",
+      "16"
+    ]
+  },
+  {
+    "id": 112,
+    "section": "Laws and Rules of the Road",
+    "question": "When passing a bicyclist, you must leave at least:",
+    "correct": "3 feet of space",
+    "incorrect": [
+      "1 foot of space",
+      "10 feet of space"
+    ]
+  },
+  {
+    "id": 113,
+    "section": "Laws and Rules of the Road",
+    "question": "Bicyclists must ride:",
+    "correct": "In the same direction as traffic",
+    "incorrect": [
+      "Facing oncoming traffic",
+      "In whichever direction they prefer"
+    ]
+  },
+  {
+    "id": 114,
+    "section": "Laws and Rules of the Road",
+    "question": "Fines for traffic violations in work zones can be:",
+    "correct": "$1,000 or more",
+    "incorrect": [
+      "$50 or less",
+      "$200 at most"
+    ]
+  },
+  {
+    "id": 115,
+    "section": "Laws and Rules of the Road",
+    "question": "In a construction or maintenance zone when workers are present, traffic fines are:",
+    "correct": "Doubled",
+    "incorrect": [
+      "Waived",
+      "Reduced by half"
+    ]
+  },
+  {
+    "id": 116,
+    "section": "Laws and Rules of the Road",
+    "question": "When approaching a stopped tow truck or emergency vehicle with flashing lights, you must:",
+    "correct": "Move over and slow down",
+    "incorrect": [
+      "Speed up to pass quickly",
+      "Stop in your lane until it leaves"
+    ]
+  },
+  {
+    "id": 117,
+    "section": "Laws and Rules of the Road",
+    "question": "If you are driving slower than other traffic, you should use:",
+    "correct": "The right lane",
+    "incorrect": [
+      "The left lane",
+      "The center left turn lane"
+    ]
+  },
+  {
+    "id": 118,
+    "section": "Laws and Rules of the Road",
+    "question": "When towing a vehicle or trailer, you should drive in:",
+    "correct": "The far-right lane",
+    "incorrect": [
+      "The far-left lane",
+      "Any lane"
+    ]
+  },
+  {
+    "id": 119,
+    "section": "Laws and Rules of the Road",
+    "question": "Unless otherwise posted, what is the speed limit within 500 feet of a school while children are outside or crossing?",
+    "correct": "25 mph",
+    "incorrect": [
+      "35 mph",
+      "45 mph"
+    ]
+  },
+  {
+    "id": 120,
+    "section": "Laws and Rules of the Road",
+    "question": "A school bus ahead of you is flashing red lights. You must:",
+    "correct": "Stop, from either direction, until the lights stop flashing",
+    "incorrect": [
+      "Slow to 10 mph and pass the bus carefully",
+      "Stop only if you are behind the bus, not facing it"
+    ]
+  },
+  {
+    "id": 121,
+    "section": "Laws and Rules of the Road",
+    "question": "Failing to stop for a school bus with flashing red lights can result in:",
+    "correct": "Up to a $1,000 fine and a one-year license suspension",
+    "incorrect": [
+      "A written warning for a first offense",
+      "A $50 fine with no other penalty"
+    ]
+  },
+  {
+    "id": 122,
+    "section": "Laws and Rules of the Road",
+    "question": "A school bus is stopped with red lights flashing on the other side of a divided highway. You:",
+    "correct": "Do not need to stop",
+    "incorrect": [
+      "Must stop until the lights stop flashing",
+      "Must slow to 15 mph"
+    ]
+  },
+  {
+    "id": 123,
+    "section": "Laws and Rules of the Road",
+    "question": "Some school buses flash yellow lights before stopping. When you see them, you should:",
+    "correct": "Slow down and prepare to stop",
+    "incorrect": [
+      "Speed up to pass the bus",
+      "Stop immediately"
+    ]
+  },
+  {
+    "id": 124,
+    "section": "Laws and Rules of the Road",
+    "question": "What is the speed limit at a blind intersection?",
+    "correct": "15 mph",
+    "incorrect": [
+      "25 mph",
+      "35 mph"
+    ]
+  },
+  {
+    "id": 125,
+    "section": "Laws and Rules of the Road",
+    "question": "What is the speed limit in an alley?",
+    "correct": "15 mph",
+    "incorrect": [
+      "25 mph",
+      "30 mph"
+    ]
+  },
+  {
+    "id": 126,
+    "section": "Laws and Rules of the Road",
+    "question": "Unless otherwise posted, what is the speed limit in business or residential districts?",
+    "correct": "25 mph",
+    "incorrect": [
+      "35 mph",
+      "45 mph"
+    ]
+  },
+  {
+    "id": 127,
+    "section": "Laws and Rules of the Road",
+    "question": "If you cannot see 400 feet down the tracks in both directions, what is the speed limit within 100 feet of a railroad crossing?",
+    "correct": "15 mph",
+    "incorrect": [
+      "25 mph",
+      "30 mph"
+    ]
+  },
+  {
+    "id": 128,
+    "section": "Laws and Rules of the Road",
+    "question": "When a signal or crossing gate warns of a train, stop at least how far from the nearest track?",
+    "correct": "15 feet",
+    "incorrect": [
+      "5 feet",
+      "50 feet"
+    ]
+  },
+  {
+    "id": 129,
+    "section": "Laws and Rules of the Road",
+    "question": "At a railroad crossing, the gate rises but the red lights are still flashing. You should:",
+    "correct": "Stay stopped and wait",
+    "incorrect": [
+      "Proceed since the gate is up",
+      "Drive around the gate"
+    ]
+  },
+  {
+    "id": 130,
+    "section": "Laws and Rules of the Road",
+    "question": "Railroad crossing gates are down but you do not see a train. You should:",
+    "correct": "Call the railroad's posted emergency number or 911",
+    "incorrect": [
+      "Drive carefully around the lowered gates",
+      "Sound your horn and cross the tracks slowly"
+    ]
+  },
+  {
+    "id": 131,
+    "section": "Laws and Rules of the Road",
+    "question": "Funeral processions:",
+    "correct": "Have the right-of-way",
+    "incorrect": [
+      "Must yield to all other traffic",
+      "Must stop at every green light"
+    ]
+  },
+  {
+    "id": 132,
+    "section": "Laws and Rules of the Road",
+    "question": "An adult driver's license may be suspended for getting how many points in 12 months?",
+    "correct": "4 points",
+    "incorrect": [
+      "2 points",
+      "10 points"
+    ]
+  },
+  {
+    "id": 133,
+    "section": "Laws and Rules of the Road",
+    "question": "A provisional (minor) driver with two at-fault collisions or convictions may not drive for 30 days unless accompanied by a licensed adult who is at least:",
+    "correct": "25 years old",
+    "incorrect": [
+      "18 years old",
+      "21 years old"
+    ]
+  },
+  {
+    "id": 134,
+    "section": "Laws and Rules of the Road",
+    "question": "For a minor, three at-fault collisions or convictions can result in:",
+    "correct": "A six-month suspension and one year of probation",
+    "incorrect": [
+      "A written warning from the DMV only",
+      "A one-day suspension of the driving privilege"
+    ]
+  },
+  {
+    "id": 135,
+    "section": "Safe Driving",
+    "question": "How far ahead should you scan the road while driving?",
+    "correct": "At least 10 seconds ahead",
+    "incorrect": [
+      "At least 2 seconds ahead",
+      "Only as far as the vehicle directly in front of you"
+    ]
+  },
+  {
+    "id": 136,
+    "section": "Safe Driving",
+    "question": "What is the recommended rule for a safe following distance?",
+    "correct": "The three-second rule",
+    "incorrect": [
+      "The one-second rule",
+      "One car length at any speed"
+    ]
+  },
+  {
+    "id": 137,
+    "section": "Safe Driving",
+    "question": "If another vehicle merges too closely in front of you, you should:",
+    "correct": "Take your foot off the accelerator to create space",
+    "incorrect": [
+      "Speed up and sound your horn to warn them",
+      "Brake hard immediately to avoid hitting them"
+    ]
+  },
+  {
+    "id": 138,
+    "section": "Safe Driving",
+    "question": "If a driver is tailgating you, you should:",
+    "correct": "Keep your course and speed, then merge right when it is safe",
+    "incorrect": [
+      "Tap your brakes hard to warn them to back off",
+      "Speed up well over the limit to get away from them"
+    ]
+  },
+  {
+    "id": 139,
+    "section": "Safe Driving",
+    "question": "Most vehicles have blind spots located:",
+    "correct": "To the sides, slightly behind the driver",
+    "incorrect": [
+      "Directly in front of the vehicle",
+      "Directly above the hood"
+    ]
+  },
+  {
+    "id": 140,
+    "section": "Safe Driving",
+    "question": "How should you check your blind spots?",
+    "correct": "Turn only your head, not your body or the steering wheel",
+    "incorrect": [
+      "Turn your whole body and the steering wheel",
+      "Use only your rearview mirror"
+    ]
+  },
+  {
+    "id": 141,
+    "section": "Safe Driving",
+    "question": "If the headlights of an oncoming vehicle are too bright, you should:",
+    "correct": "Look toward the right edge of your lane",
+    "incorrect": [
+      "Look directly at the headlights",
+      "Turn on your high beams in response"
+    ]
+  },
+  {
+    "id": 142,
+    "section": "Safe Driving",
+    "question": "When driving at night, you should be able to:",
+    "correct": "Stop within the distance lit by your headlights",
+    "incorrect": [
+      "Stop within twice the distance lit by your headlights",
+      "Drive at the same speed as during the day"
+    ]
+  },
+  {
+    "id": 143,
+    "section": "Safe Driving",
+    "question": "If a vehicle with only one working headlight is approaching you at night, you should:",
+    "correct": "Move as far to the right as possible",
+    "incorrect": [
+      "Move toward the center line",
+      "Flash your high beams and continue"
+    ]
+  },
+  {
+    "id": 144,
+    "section": "Safe Driving",
+    "question": "If your vehicle starts to skid on a slippery surface, you should:",
+    "correct": "Ease off the gas and steer in the direction of the skid",
+    "incorrect": [
+      "Slam on the brakes and hold them down firmly",
+      "Steer sharply in the opposite direction of the skid"
+    ]
+  },
+  {
+    "id": 145,
+    "section": "Safe Driving",
+    "question": "Locked-wheel skids are usually caused by:",
+    "correct": "Braking too hard while going too fast",
+    "incorrect": [
+      "Driving too slowly in the rain",
+      "Using low-beam headlights"
+    ]
+  },
+  {
+    "id": 146,
+    "section": "Safe Driving",
+    "question": "If your vehicle has four-wheel anti-lock brakes (ABS), in an emergency stop you should:",
+    "correct": "Apply firm, steady pressure to the brake pedal",
+    "incorrect": [
+      "Pump the brake pedal rapidly to avoid a skid",
+      "Take your foot off the brake and steer only"
+    ]
+  },
+  {
+    "id": 147,
+    "section": "Safe Driving",
+    "question": "If your brake pedal suddenly sinks to the floor, you should:",
+    "correct": "Pump the brake pedal by gently applying and releasing pressure",
+    "incorrect": [
+      "Turn off the engine immediately while still moving",
+      "Shift into park right away while still moving"
+    ]
+  },
+  {
+    "id": 148,
+    "section": "Safe Driving",
+    "question": "On wet roads, you should reduce your speed by about:",
+    "correct": "5 to 10 mph",
+    "incorrect": [
+      "1 to 2 mph",
+      "20 to 30 mph"
+    ]
+  },
+  {
+    "id": 149,
+    "section": "Safe Driving",
+    "question": "On packed snow, you should reduce your speed by:",
+    "correct": "Half",
+    "incorrect": [
+      "5 mph",
+      "One-quarter"
+    ]
+  },
+  {
+    "id": 150,
+    "section": "Safe Driving",
+    "question": "On ice, you should drive no faster than:",
+    "correct": "5 mph",
+    "incorrect": [
+      "15 mph",
+      "25 mph"
+    ]
+  },
+  {
+    "id": 151,
+    "section": "Safe Driving",
+    "question": "Which part of the road freezes first in cold weather?",
+    "correct": "Bridges and overpasses",
+    "incorrect": [
+      "Roads in direct sunlight",
+      "Residential streets"
+    ]
+  },
+  {
+    "id": 152,
+    "section": "Safe Driving",
+    "question": "Shaded areas of the road in cold, wet weather:",
+    "correct": "Freeze first and dry out last",
+    "incorrect": [
+      "Freeze last and dry out first",
+      "Never freeze"
+    ]
+  },
+  {
+    "id": 153,
+    "section": "Safe Driving",
+    "question": "Roads are especially slippery when:",
+    "correct": "It first starts to rain after a dry, hot spell",
+    "incorrect": [
+      "The road surface has just been swept by a street sweeper",
+      "It is a sunny, dry afternoon with no wind"
+    ]
+  },
+  {
+    "id": 154,
+    "section": "Safe Driving",
+    "question": "In heavy rain, fog, or snow, if you cannot see farther than 100 feet, do not drive faster than:",
+    "correct": "30 mph",
+    "incorrect": [
+      "45 mph",
+      "55 mph"
+    ]
+  },
+  {
+    "id": 155,
+    "section": "Safe Driving",
+    "question": "Hydroplaning happens when:",
+    "correct": "Your tires lose contact with the road on a layer of water",
+    "incorrect": [
+      "Your brakes overheat on a long downhill grade",
+      "Your engine stalls in cold or freezing weather"
+    ]
+  },
+  {
+    "id": 156,
+    "section": "Safe Driving",
+    "question": "The best way to avoid hydroplaning is to:",
+    "correct": "Slow down and steer around standing water when possible",
+    "incorrect": [
+      "Speed up so you pass through standing water quickly",
+      "Brake hard whenever you see water on the road"
+    ]
+  },
+  {
+    "id": 157,
+    "section": "Safe Driving",
+    "question": "If your vehicle is stuck in snow or mud, you should:",
+    "correct": "Shift to low gear, keep wheels straight, and rock gently",
+    "incorrect": [
+      "Spin the wheels as fast as possible to dig yourself out",
+      "Turn the wheels sharply from side to side while accelerating"
+    ]
+  },
+  {
+    "id": 158,
+    "section": "Safe Driving",
+    "question": "In very high winds, you should:",
+    "correct": "Reduce speed, hold the wheel firmly, and not use cruise control",
+    "incorrect": [
+      "Use cruise control to help keep a steady, safe speed",
+      "Drive faster so you get out of the wind sooner"
+    ]
+  },
+  {
+    "id": 159,
+    "section": "Safe Driving",
+    "question": "When driving in fog or smoke, you should use:",
+    "correct": "Low-beam headlights",
+    "incorrect": [
+      "High-beam headlights",
+      "Only parking lights"
+    ]
+  },
+  {
+    "id": 160,
+    "section": "Safe Driving",
+    "question": "If fog becomes so thick that you can barely see, you should:",
+    "correct": "Pull off the road, turn on your emergency flashers, and wait",
+    "incorrect": [
+      "Turn on your high beams so you can see farther, and keep going",
+      "Stop in your lane, turn off your lights, and wait"
+    ]
+  },
+  {
+    "id": 161,
+    "section": "Safe Driving",
+    "question": "If you have a tire blowout, you should:",
+    "correct": "Hold the steering wheel firmly and gradually release the accelerator",
+    "incorrect": [
+      "Brake hard immediately to stop the vehicle as quickly as possible",
+      "Swerve quickly onto the shoulder and then brake"
+    ]
+  },
+  {
+    "id": 162,
+    "section": "Safe Driving",
+    "question": "If your wheels drift off the pavement, you should:",
+    "correct": "Grip the wheel, take your foot off the accelerator, brake gently, and steer back when safe",
+    "incorrect": [
+      "Jerk the wheel to get back on the pavement right away at full speed",
+      "Slam on the brakes and turn the wheel sharply"
+    ]
+  },
+  {
+    "id": 163,
+    "section": "Safe Driving",
+    "question": "Your vehicle stalls on the railroad tracks and a train is coming. You should get out and run:",
+    "correct": "Diagonally away from the tracks, toward the direction the train is coming from",
+    "incorrect": [
+      "In the same direction the train is traveling, along the tracks",
+      "Straight along the tracks, away from the oncoming train"
+    ]
+  },
+  {
+    "id": 164,
+    "section": "Safe Driving",
+    "question": "Why should you never start your vehicle in a closed garage?",
+    "correct": "Carbon monoxide is an odorless, deadly gas",
+    "incorrect": [
+      "The engine will overheat in a closed space",
+      "It will drain your battery faster than normal"
+    ]
+  },
+  {
+    "id": 165,
+    "section": "Safe Driving",
+    "question": "If your vehicle breaks down on the freeway, you should:",
+    "correct": "Pull onto the right shoulder, exit on the right side, and call 511 or use a call box",
+    "incorrect": [
+      "Stop in your lane, turn on your flashers, and wait for help",
+      "Walk across the freeway lanes to find help on the other side"
+    ]
+  },
+  {
+    "id": 166,
+    "section": "Safe Driving",
+    "question": "The Basic Speed Law means:",
+    "correct": "You may never drive faster than is safe for current conditions",
+    "incorrect": [
+      "You may always drive at the posted speed limit",
+      "You may drive 10 mph over the limit to pass"
+    ]
+  },
+  {
+    "id": 167,
+    "section": "Safe Driving",
+    "question": "Unless otherwise posted, the maximum speed limit on most California highways is:",
+    "correct": "65 mph",
+    "incorrect": [
+      "55 mph",
+      "75 mph"
+    ]
+  },
+  {
+    "id": 168,
+    "section": "Safe Driving",
+    "question": "Unless otherwise posted, the maximum speed on a two-lane undivided highway, or when towing a trailer, is:",
+    "correct": "55 mph",
+    "incorrect": [
+      "45 mph",
+      "65 mph"
+    ]
+  },
+  {
+    "id": 169,
+    "section": "Safe Driving",
+    "question": "Using a handheld cell phone while driving is:",
+    "correct": "Illegal",
+    "incorrect": [
+      "Legal at red lights",
+      "Legal on residential streets"
+    ]
+  },
+  {
+    "id": 170,
+    "section": "Safe Driving",
+    "question": "Drivers under 18 may use a cell phone while driving only:",
+    "correct": "To call for emergency help",
+    "incorrect": [
+      "If it is hands-free",
+      "To read text messages"
+    ]
+  },
+  {
+    "id": 171,
+    "section": "Safe Driving",
+    "question": "How should a shoulder harness be worn?",
+    "correct": "Across the shoulder and chest with little or no slack",
+    "incorrect": [
+      "Under your arm, with the belt snug against your side",
+      "Behind your back, with only the lap belt across you"
+    ]
+  },
+  {
+    "id": 172,
+    "section": "Safe Driving",
+    "question": "Children under 8 years old, or shorter than 4 feet 9 inches, must ride:",
+    "correct": "In a child safety seat or booster seat in the back seat",
+    "incorrect": [
+      "In the front seat with an adult seat belt",
+      "Anywhere, as long as they wear a seat belt"
+    ]
+  },
+  {
+    "id": 173,
+    "section": "Safe Driving",
+    "question": "A child under 2 years old who weighs under 40 pounds and is shorter than 40 inches must ride in:",
+    "correct": "A rear-facing child restraint",
+    "incorrect": [
+      "A forward-facing booster seat in the front seat",
+      "A regular adult seat belt in the back seat"
+    ]
+  },
+  {
+    "id": 174,
+    "section": "Safe Driving",
+    "question": "A driver can be ticketed if a passenger under what age is not properly secured?",
+    "correct": "16",
+    "incorrect": [
+      "8",
+      "21"
+    ]
+  },
+  {
+    "id": 175,
+    "section": "Safe Driving",
+    "question": "To be safe from an airbag deploying, how far should you sit from the airbag cover?",
+    "correct": "At least 10 inches",
+    "incorrect": [
+      "At least 2 inches",
+      "At least 3 feet"
+    ]
+  },
+  {
+    "id": 176,
+    "section": "Safe Driving",
+    "question": "It is illegal to leave a child unattended in a vehicle if the child is:",
+    "correct": "6 years old or younger, without someone at least 12 years old supervising",
+    "incorrect": [
+      "10 years old or younger, with no exceptions for supervision",
+      "Under 2 years old only, if the windows are closed"
+    ]
+  },
+  {
+    "id": 177,
+    "section": "Alcohol and Drugs",
+    "question": "It is illegal for a driver 21 or older to drive with a blood alcohol concentration (BAC) of:",
+    "correct": "0.08% or higher",
+    "incorrect": [
+      "0.10% or higher",
+      "0.15% or higher"
+    ]
+  },
+  {
+    "id": 178,
+    "section": "Alcohol and Drugs",
+    "question": "It is illegal for a driver under 21 to drive with a BAC of:",
+    "correct": "0.01% or higher",
+    "incorrect": [
+      "0.05% or higher",
+      "0.08% or higher"
+    ]
+  },
+  {
+    "id": 179,
+    "section": "Alcohol and Drugs",
+    "question": "It is illegal to drive a vehicle that requires a commercial license with a BAC of:",
+    "correct": "0.04% or higher",
+    "incorrect": [
+      "0.08% or higher",
+      "0.10% or higher"
+    ]
+  },
+  {
+    "id": 180,
+    "section": "Alcohol and Drugs",
+    "question": "When driving passengers for hire, it is illegal to have a BAC of:",
+    "correct": "0.04% or higher",
+    "incorrect": [
+      "0.08% or higher",
+      "0.12% or higher"
+    ]
+  },
+  {
+    "id": 181,
+    "section": "Alcohol and Drugs",
+    "question": "Can you be arrested for DUI if your BAC is below the legal limit?",
+    "correct": "Yes, if your driving is impaired",
+    "incorrect": [
+      "No, never",
+      "Only if you are under 18"
+    ]
+  },
+  {
+    "id": 182,
+    "section": "Alcohol and Drugs",
+    "question": "Is it legal to drive after taking a prescription or over-the-counter medicine that affects your driving?",
+    "correct": "No, it is illegal",
+    "incorrect": [
+      "Yes, if a doctor prescribed it",
+      "Yes, if it was bought over the counter"
+    ]
+  },
+  {
+    "id": 183,
+    "section": "Alcohol and Drugs",
+    "question": "If you refuse to take a chemical test when suspected of DUI, the DMV will suspend or revoke your driving privilege for:",
+    "correct": "One year",
+    "incorrect": [
+      "30 days",
+      "One week"
+    ]
+  },
+  {
+    "id": 184,
+    "section": "Alcohol and Drugs",
+    "question": "By driving in California, you have agreed to take a breath, blood, or urine test if suspected of DUI. This is called:",
+    "correct": "Implied consent",
+    "incorrect": [
+      "Probable cause",
+      "Zero tolerance"
+    ]
+  },
+  {
+    "id": 185,
+    "section": "Alcohol and Drugs",
+    "question": "If you carry an opened container of alcohol in your vehicle, it must be kept:",
+    "correct": "In the trunk or an area where passengers do not sit",
+    "incorrect": [
+      "In the glove box or center console",
+      "Under the driver's seat or in a door pocket"
+    ]
+  },
+  {
+    "id": 186,
+    "section": "Alcohol and Drugs",
+    "question": "Which counts as one alcoholic drink?",
+    "correct": "12 oz of 5% beer",
+    "incorrect": [
+      "24 oz of 5% beer",
+      "40 oz of 5% beer"
+    ]
+  },
+  {
+    "id": 187,
+    "section": "Alcohol and Drugs",
+    "question": "After a DUI arrest, you may receive a temporary license that is valid for:",
+    "correct": "30 days",
+    "incorrect": [
+      "7 days",
+      "6 months"
+    ]
+  },
+  {
+    "id": 188,
+    "section": "Alcohol and Drugs",
+    "question": "After a DUI arrest, you have how many days to request a DMV administrative hearing?",
+    "correct": "10 days",
+    "incorrect": [
+      "3 days",
+      "90 days"
+    ]
+  },
+  {
+    "id": 189,
+    "section": "Alcohol and Drugs",
+    "question": "DUI convictions remain on your driving record for:",
+    "correct": "10 years",
+    "incorrect": [
+      "1 year",
+      "3 years"
+    ]
+  },
+  {
+    "id": 190,
+    "section": "Alcohol and Drugs",
+    "question": "A driver under 21 may carry alcohol in a vehicle only if:",
+    "correct": "Someone 21 or older is with you and the container is sealed",
+    "incorrect": [
+      "The alcohol is kept closed in the glove box",
+      "The driver promises not to drink any of it"
+    ]
+  },
+  {
+    "id": 191,
+    "section": "Alcohol and Drugs",
+    "question": "A driver under 21 caught with alcohol in the vehicle may have the vehicle impounded for up to:",
+    "correct": "30 days",
+    "incorrect": [
+      "24 hours",
+      "1 year"
+    ]
+  },
+  {
+    "id": 192,
+    "section": "Financial Responsibility and Collisions",
+    "question": "What is the minimum liability insurance required for the injury or death of one person?",
+    "correct": "$30,000",
+    "incorrect": [
+      "$5,000",
+      "$100,000"
+    ]
+  },
+  {
+    "id": 193,
+    "section": "Financial Responsibility and Collisions",
+    "question": "What is the minimum liability insurance required for the injury or death of more than one person?",
+    "correct": "$60,000",
+    "incorrect": [
+      "$20,000",
+      "$250,000"
+    ]
+  },
+  {
+    "id": 194,
+    "section": "Financial Responsibility and Collisions",
+    "question": "What is the minimum liability insurance required for property damage?",
+    "correct": "$15,000",
+    "incorrect": [
+      "$1,000",
+      "$50,000"
+    ]
+  },
+  {
+    "id": 195,
+    "section": "Financial Responsibility and Collisions",
+    "question": "If you are in a collision while driving without insurance, your license can be suspended for up to:",
+    "correct": "4 years, regardless of who was at fault",
+    "incorrect": [
+      "30 days, only if you were at fault",
+      "6 months, only if someone was hurt"
+    ]
+  },
+  {
+    "id": 196,
+    "section": "Financial Responsibility and Collisions",
+    "question": "If anyone is injured or killed in a collision, you must report it to law enforcement within:",
+    "correct": "24 hours",
+    "incorrect": [
+      "7 days",
+      "30 days"
+    ]
+  },
+  {
+    "id": 197,
+    "section": "Financial Responsibility and Collisions",
+    "question": "You must report a collision to the DMV (SR 1 form) within 10 days if:",
+    "correct": "Property damage is over $1,000 or anyone is injured or killed",
+    "incorrect": [
+      "Property damage is over $5,000, but only if someone was hurt",
+      "You were the driver at fault, regardless of damage"
+    ]
+  },
+  {
+    "id": 198,
+    "section": "Financial Responsibility and Collisions",
+    "question": "Who must file an SR 1 report after a reportable collision?",
+    "correct": "Each driver involved, even if not at fault",
+    "incorrect": [
+      "Only the driver at fault",
+      "Only the driver who called the police"
+    ]
+  },
+  {
+    "id": 199,
+    "section": "Financial Responsibility and Collisions",
+    "question": "If you hit a parked vehicle and cannot find the owner, you must:",
+    "correct": "Leave a note with your name, address, and contact information",
+    "incorrect": [
+      "Drive away, since the owner is not there to talk to",
+      "Wait at the scene for up to 24 hours for the owner"
+    ]
+  },
+  {
+    "id": 200,
+    "section": "Financial Responsibility and Collisions",
+    "question": "Leaving the scene of a collision you were involved in without stopping is called:",
+    "correct": "Hit-and-run",
+    "incorrect": [
+      "Failure to yield",
+      "Reckless endangerment"
+    ]
+  }
+]

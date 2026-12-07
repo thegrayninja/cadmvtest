@@ -1663,9 +1663,9 @@
     "id": 167,
     "section": "Safe Driving",
     "question": "Unless otherwise posted, the maximum speed limit on most California highways is:",
-    "correct": "65 mph",
+    "correct": "55 mph",
     "incorrect": [
-      "55 mph",
+      "65 mph",
       "75 mph"
     ]
   },
